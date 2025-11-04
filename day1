@@ -1,0 +1,30 @@
+npm install -g typescript
+tsc --init   (we can see tsconfig.json)
+variable :
+	let id:number =10;
+	let sname: string = "gowthaman";
+	let isValid: boolean = true;
+	let marks: number[] = [44,95,66,77,88];
+	let x:any ="gowtham"; or 34 or 45.5 or ture or ["","",""]
+	let xarr:any[]=["gowtham",99,true,88.4];
+
+note:	any:it supports all the datatype
+
+program:1
+	const dis=(a,b)=>{
+	return a+b;
+	}
+	console.log(dis(10,20));  // 30
+	console.log(dis("abc","def")); //abcdef
+program:2
+	const dis=(a:string,b:string)=>{
+	return a+b;
+	}
+	console.log(dis(10,20));  // error (only pass string values)
+	console.log(dis("abc","def")); // abcdef
+
+run:
+	node filename.js
+
+
+	https://youtu.be/3mDny9XAgic
